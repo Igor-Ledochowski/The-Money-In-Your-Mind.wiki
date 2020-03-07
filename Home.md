@@ -11,6 +11,7 @@ You may see results very quickly. Your confidence will improve and you will real
 
 This course is different because it's based on real-world solutions and delivered by one of the world's best and most knowledgeable teachers on the subject.
 
-Igor has a long, strong track record of helping clients and students get results. That's why The Money In Your Mind Will work for you.
+Igor has a long, strong track record of helping clients and students get results. 
+That's why The Money In Your Mind Will work for you.
 
 [Click here to Get Wealthy!](https://themoneyinyourmind.org/orderpage/)
